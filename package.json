@@ -1,0 +1,30 @@
+{
+  "name": "cc-swap",
+  "version": "1.0.0",
+  "description": "Manage multiple Claude Code profiles by swapping ~/.claude config directories",
+  "bin": {
+    "ccs": "./bin/ccs.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trquoccuong/claude-code-swap.git"
+  },
+  "homepage": "https://github.com/trquoccuong/claude-code-swap#readme",
+  "keywords": [
+    "claude",
+    "claude-code",
+    "profile",
+    "multi-account",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT"
+}
